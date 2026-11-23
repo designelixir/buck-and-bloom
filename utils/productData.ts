@@ -54,6 +54,7 @@ export const productsData = [
             Please select a shipping options with 2 business days or less estimate.&nbsp; For most Colorado orders, UPS Ground will be sufficient. <span class="red-text">If you're local and would like to pick up at the farm store, <a href="https://docs.google.com/forms/d/e/1FAIpQLSeljL9z5epgVlWmKbHg-8sRtw6IUnqjFJsPMqthnMKveyVCUw/viewform" target="_blank" >please reserve using this link.</a></span>
             If you are unable to make that pickup window please contact us to make separate accommodations at <a href="mailto:buckandbloomcheese@gmail.com">buckandbloomcheese@gmail.com</a>.
         </p>
+        <p>If you plan to purchase multiple bundles, please complete one order before moving on to the next.</p>
         <p>Bundle includes:</p>
         <ul>
         <li><strong>Mont Creme Camembert</strong>- 8-10 oz. - Similar to Brie. A2 Cow's Milk cheese with a white rind a decadent, creamy texture. </li>
