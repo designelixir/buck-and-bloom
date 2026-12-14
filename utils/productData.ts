@@ -43,7 +43,7 @@ export const productsData = [
 
     {
     id: 'holiday-cheese-board-bundle',
-    showProduct: true,
+    showProduct: false,
     featured: true,
     shopifyProductId: '10803834913071',
     title: 'Holiday Cheese Board Bundle',

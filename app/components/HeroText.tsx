@@ -1,9 +1,11 @@
 import Link from "next/link";
+import ScrollArrow from "./ScrollArrow";
 
 export default function HeroText() {
 
   return (
-    <div className="hero-wrapper fade-in hero-wrapper-bg flex-center-center flex-column full-width" >
+    <div className="hero-wrapper hero-wrapper-bg fade-in flex-start-center flex-column full-width" >
+      <div className="hero-wrapper-text flex-center-center flex-column">
         <h1 className="centered-text">Artisan cheese hand-crafted in Colorado&apos;s Highlands</h1>
         <h3 className="centered-text">
           Buck and Bloom Cheese Company is a small but mighty team of cheesemakers offering artisan goat and cow cheeses to our home state of Colorado. 
@@ -12,9 +14,12 @@ export default function HeroText() {
 
             
                 
-                <Link href="https://www.instagram.com/buckandbloomcheese/" target="_blank" className="no-link-styling" style={{marginTop:'15px'}}>
-                    <button> @buckandbloomcheese</button>
-                </Link>
+        <Link href="https://www.instagram.com/buckandbloomcheese/" target="_blank" className="no-link-styling" style={{marginTop:'15px'}}>
+            <button> @buckandbloomcheese</button>
+        </Link>
+      </div>
+      <ScrollArrow></ScrollArrow>
+        
             
     </div>
   );

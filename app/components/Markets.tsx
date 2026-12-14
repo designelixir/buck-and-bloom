@@ -10,12 +10,12 @@ import { MarketGridProps } from "@/types/globalTypes";
 
 export default function Markets({ events = [] }: MarketGridProps) {
     return (
-        <section id="markets" style={{paddingTop: '120px'}}>
+        <section id="markets" style={{paddingTop: 'clamp(50px, 10%, 100px)'}}>
             <SectionObserver sectionId="markets" />
             <div className="flex-center-center">
-                <Image src="/flora-2.svg" alt="floral detail" height={25} width={25} style={{marginRight: '25px'}}></Image>
+                <Image src="/flora-2.svg" alt="floral detail" height={34} width={25} style={{marginRight: '25px'}}></Image>
                 <h2 className="centered-text">Markets, Events &amp; Hours</h2>
-                <Image src="/flora-3.svg" alt="floral detail" height={25} width={25} style={{marginLeft: '25px'}}></Image>
+                <Image src="/flora-3.svg" alt="floral detail" height={34} width={25} style={{marginLeft: '25px'}}></Image>
             </div>
             
             <div>

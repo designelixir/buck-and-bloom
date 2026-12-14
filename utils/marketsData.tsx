@@ -8,7 +8,7 @@ export const marketData = [
         time: <><em>Visit Google Maps for current hours</em></>,
         location: "31700 US 24, Buena Vista, CO",
         locationLink: "https://maps.app.goo.gl/bmdHdDnj1RaeHvyJA",
-        detailsUrl: "https://www.bvfarmstay.com/general-store",
+        detailsUrl: "https://www.buenavistafarm.com/store.html",
         eventImage: 'url("/jumpin-good-2.svg")'
     },
     {

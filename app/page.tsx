@@ -5,12 +5,13 @@ import VisitUs from "./components/VisitUs"
 import About from "./components/About"
 import Contact from "./components/Contact"
 
+
 export default function Homepage2(){
     return(
 
             <main className="full-width">
                 <HeroText></HeroText>
-                <ProductHero/>
+                {/* <ProductHero/> */}
                 <Markets/>
                 <VisitUs></VisitUs>
                 <About></About>

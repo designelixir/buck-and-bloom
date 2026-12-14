@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="basic-padding flex-center-center flex-column" role="contentinfo">
       <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} style={{ background: "none", border: "none", padding: 0, cursor: "pointer" }} aria-label="Scroll to top">
-        <Image src="/Buck&Bloom-Lettermark(cream).svg" className="basic-margin" alt="Buck and Bloom Lettermark Logo" width={300} height={100} priority />
+        <Image src="/Buck&Bloom-Lettermark(cream).svg" className="basic-margin" alt="Buck and Bloom Lettermark Logo" width={300} height={72} priority />
       </button>
       <small className="cream-text reader-text native-record">Plant No. 08-98</small>
 
@@ -22,7 +22,7 @@ export default function Footer() {
       
       <nav className="flex-center-center basic-padding" aria-label="Social media links">
         <Link href="https://www.instagram.com/buckandbloomcheese/" target="_blank" rel="noopener noreferrer" aria-label="Follow Buck and Bloom on Instagram" className="hover" style={{ marginRight: "15px" }}><Image src="/ig.svg" alt="instagram icon" role="presentation" width={25} height={25} /></Link>
-        <Link href="https://www.facebook.com/profile.php?id=61578967916917" target="_blank" rel="noopener noreferrer" aria-label="Follow Buck and Bloom on Facebook" className="hover"><Image src="/fb.svg" alt="facebook icon" role="presentation" width={25} height={25} /></Link>
+        <Link href="https://www.facebook.com/profile.php?id=61578967916917" target="_blank" rel="noopener noreferrer" aria-label="Follow Buck and Bloom on Facebook" className="hover"><Image src="/fb.svg" alt="facebook icon" role="presentation" width={13} height={25} /></Link>
       </nav>
       <div className="flex-center-center full-width">
         <Link href="https://coloradoproud.com/" className="hover" target="_blank" rel="noopener">

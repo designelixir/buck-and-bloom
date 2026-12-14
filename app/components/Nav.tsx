@@ -35,21 +35,21 @@ export default function Nav() {
     onEnterBack: () => gsap.to(".nav-inner", { minHeight: "170px", duration: 0.3, ease: "power2.out" }),
   });
 }, [animationDone]);
-const applyLink = '/shop/holiday-cheese-board-bundle'
+  const bannerLink = '/shop/holiday-cheese-board-bundle'
 
   return (
     <>
     {/* Announcement bar - comment out to hide \*/}
-    
+{/*     
     <div className="announcement-bar-container slide-in-top flex-start-start no-flex-grow">
       <div className="flex-center-spacebetween no-flex-grow full-width announcement-bar-inner">
         <div style={{ width: '75px' }}></div>
-        <Link href={applyLink} target="_blank" className="no-link-styling">
+        <Link href={bannerLink} target="_blank" className="no-link-styling">
           <p className="centered-text"> <strong>Pre-order a Holiday Cheese Board Bundle by December 14th! </strong>Click here for details and to purchase or reserve your bundle.</p>
         </Link>
         <button onClick={(e) => e.currentTarget.closest('.announcement-bar-inner')?.parentElement?.classList.add('announcement-bar-hide')} className="close-button no-hover-grow" aria-label="Close announcement">&times;</button>
       </div>
-    </div>
+    </div> */}
     
     
     
@@ -59,9 +59,9 @@ const applyLink = '/shop/holiday-cheese-board-bundle'
           
           
           <a id="marketsLink" href="/#markets" className="nav-link markets-link">Markets</a>
-          <Image src="/flora.svg" alt="floral detail" height={25} width={25} />
+          <Image src="/flora.svg" alt="floral detail" height={25} width={34} />
           <a id="visitLink" href="/#visit-us" className="nav-link visit-us-link">Visit Us</a>
-          <Image src="/flora.svg" alt="floral detail" height={25} width={25} />
+          <Image src="/flora.svg" alt="floral detail" height={25} width={34} />
           <a id="aboutLink" href="/#about" className="nav-link about-link">About</a>
           
         </div>
@@ -71,7 +71,7 @@ const applyLink = '/shop/holiday-cheese-board-bundle'
             <Image src="/ig.svg" alt="instagram icon" width={20} height={20} />
           </Link>
           <Link href="https://www.facebook.com/profile.php?id=61578967916917" target="_blank" className="no-link-styling fade-in">
-            <Image src="/fb.svg" alt="facebook icon" width={20} height={20} />
+            <Image src="/fb.svg" alt="facebook icon" width={10} height={20} />
           </Link>
         </div>
 
@@ -84,11 +84,11 @@ const applyLink = '/shop/holiday-cheese-board-bundle'
           
           
            <a id="tourLink" href="/tour" className="nav-link shop-link">Tour the Farm</a>
-          <Image src="/flora.svg" alt="floral detail" height={25} width={25} />
+          {/* <Image src="/flora.svg" alt="floral detail" height={25} width={34} /> */}
           {/* <a id="jobsLink" href="/jobs" className="nav-link jobs-link">Jobs</a> */}
-          <a id="shopLink" href="/shop" className="nav-link shop-link">Shop</a>
+          {/* <a id="shopLink" href="/shop" className="nav-link shop-link">Shop</a> */}
           
-          <Image src="/flora.svg" alt="floral detail" height={25} width={25} />
+          <Image src="/flora.svg" alt="floral detail" height={25} width={34} />
           <a id="contactLink" href="/#contact" className="nav-link contact-link">Contact</a>
           
         </div>
